@@ -1,8 +1,6 @@
 Learning Plan
 =============
 
-Thinking we can start with doing Tuesdays (2-3pm) and Thursdays (10-11am). I can add this to our calendars.  
-
 Rough list of things I'm interested in having you cover (in any order)
 
 # Resources
