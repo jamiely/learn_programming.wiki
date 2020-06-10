@@ -13,7 +13,12 @@ Rough list of things I'm interested in having you cover (in any order)
 * Software Dev
 * help me create a GitHub page and 
 * talk about Git some more
-* Some books pertaining to readability/maintainability and practice:
+* Some books pertaining to readability/maintainability and practice: See Software Crafstmanship, below.
+
+# General Programming
+## Software Craftsmanship
+Resources:
+* [The Pragmattic Programer by Andy Hunt and Dave Thomas](https://www.goodreads.com/book/show/4099.The_Pragmatic_Programmer?ac=1&from_search=true&qid=wbjekEDsWX&rank=1)
 
 # Vanilla Python
 ## python basics
