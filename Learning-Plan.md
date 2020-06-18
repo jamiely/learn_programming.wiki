@@ -16,6 +16,9 @@ Rough list of things I'm interested in having you cover (in any order)
 * Some books pertaining to readability/maintainability and practice: See Software Crafstmanship, below.
 
 # General Programming
+## Learning
+* [Investigation and Creation of Software by Jessica Kerr](https://www.youtube.com/watch?v=S-LWg-tHboY)
+
 ## Software Craftsmanship
 Resources:
 * [The Pragmattic Programer by Andy Hunt and Dave Thomas](https://www.goodreads.com/book/show/4099.The_Pragmatic_Programmer?ac=1&from_search=true&qid=wbjekEDsWX&rank=1)
