@@ -1,1 +1,1 @@
-Welcome to the learn_programming wiki!
+[Learning Plan](Learning-Plan)
