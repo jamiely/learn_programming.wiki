@@ -9,3 +9,7 @@ Taking technical shortcuts that might make code more difficult to change and mai
 > As a change is started on a codebase, there is often the need to make other coordinated changes in other parts of the codebase or documentation. Changes required that are not completed are considered debt, and until paid, will incur interest on top of interest, making it cumbersome to build a project. Although the term is used in software development primarily, it can also be applied to other professions. 
 >
 > - https://en.wikipedia.org/wiki/Technical_debt
+
+# How does PyCharm relate to conda?
+
+Also, why do you need to select an interpreter for PyCharm.
