@@ -41,8 +41,9 @@ Resources:
   * virtualenv
 * dates in Python
 ### Resources
- * Video: Learn Python - Full Course for Beginners [Tutorial] https://www.youtube.com/watch?v=rfscVS0vtbw
- * Book: Eric Matthes - Python crash course _ a hands-on, project-based introduction to programming (2019, No Starch Press)
+* Video: Learn Python - Full Course for Beginners [Tutorial] https://www.youtube.com/watch?v=rfscVS0vtbw
+* Book: Eric Matthes - Python crash course _ a hands-on, project-based introduction to programming (2019, No Starch Press)
+* Tutorials with Jupiter Notebooks - https://github.com/aceking007/Byte-Sized-Code
 
 ## IDEs
 * PyCharm
